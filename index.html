@@ -72,7 +72,6 @@
     </a>
   </div>
   <div id="blog-widget"></div>
-  <div id="books-widget"></div>
   <div id="translator-widget"></div>
 </main>
 <nav class="bottom">
@@ -83,14 +82,11 @@
 </nav>
 <script src="config.js"></script>
 <script src="data.js"></script>
-<script src="books-sidebar.js?v=20260719b"></script>
 <script src="blog-promo.js"></script>
 <script src="translator-promo.js"></script>
 <script src="engine.js?v=2"></script>
 <script>
   document.addEventListener('DOMContentLoaded', () => {
-    const widget = document.getElementById('books-widget');
-    if (widget) widget.innerHTML = renderBooksSidebar();
     const blogWidget = document.getElementById('blog-widget');
     if (blogWidget) blogWidget.innerHTML = renderBlogPromo();
     const translatorWidget = document.getElementById('translator-widget');
